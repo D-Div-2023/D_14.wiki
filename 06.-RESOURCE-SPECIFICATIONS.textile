@@ -1,4 +1,4 @@
-## 6.1 MOTOR CALCULATIONS:
+## 6.1SERVOMOTOR MOTOR CALCULATIONS:
 
 6.11 SERVO MOTOR :
 
@@ -53,7 +53,7 @@ Torque = total mass * distance
                    = 2.142 kg cm
 
 
-6.2 DC MOTAR:
+6.12 DC MOTAR:
 
 TO FIND TORQUE ON DC MOTOR :-
 
