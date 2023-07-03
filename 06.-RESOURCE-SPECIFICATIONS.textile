@@ -99,3 +99,11 @@ to find maximum torque multiply calculated torque with factor of safety ( fos )
  Maximum Torque = fos * calc torque
                      = 1.5 * 0.1446
                      = 0.2169 kg cm
+
+
+
+
+
+
+6. Torqe max=0.2169*100/9.8
+           =2.21kgcm
