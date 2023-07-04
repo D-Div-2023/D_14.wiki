@@ -52,60 +52,10 @@ Torque = total mass * distance
                    = 2.142 kg cm
 
 
-6.12 DC MOTAR:
-
-TO FIND TORQUE ON DC MOTOR :-
-
-1.volume of container :-
-  v=l×b×w
-  v=80mm×5mm×30mm
-  v=(80*10^-3)×(5*10^-3)×(30*10^-3)
-  v=1.2*10^-3 m^3
-
-  v=pi*r^2*h
-   =3.14*(1.5*10^-3)^2*(9*10^-3)
-   =6.3585*10^-8 m^3
-         
-  Total volume =(1.2*10^-3)m^3 * 
-                (6.3585*10^-8)m^3
-             =1.206*10^-5m^3(approx)
-
-2.mass of Balls :-
-
- mass ( calc ) = volume * density 
-             =1.206*10^-5*1180kg/m^3
-             = 0.014 kg
-
-3.Total Mass :-
-
-Total mass= mass of container + mass of conveyor belt + mass of balls * 9
-            = 0.6935+0.4967+0.014*9
-            = 1.3162 kg
-
-4.Force :-
-
-Force = 0.5*1.3162*9.81
-      = 7.2306 N
-
-5.Torque :-
-
-Torque = force * radius
-       =7.2306*20*10^-3
-       =0.1446 N
-
-to find maximum torque multiply calculated torque with factor of safety ( fos )
-
- Maximum Torque = fos * calc torque
-                     = 1.5 * 0.1446
-                     = 0.2169 kg cm
 
 
 
-
-
-
-6. Torqe max=0.2169*100/9.8
-           =2.21kgcm
+##  6.12 DC Motor
 
 mass of the rack and pinion
 
