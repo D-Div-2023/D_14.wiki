@@ -1,6 +1,6 @@
-##  6.1 SERVO MOTOR CALCULATIONS:
+##  6.1 Stepper MOTOR CALCULATIONS:
 
-TO FIND TORQUE ON SERVO MOTOR:
+TO FIND TORQUE ON Stepper MOTOR:
 
 1.volume of vertical support :-
 volume = area * thickness of material
@@ -27,7 +27,7 @@ mass of input ( balls ) = 20 grams ( Approx )
 mass of sensors = 20 grams( Approx )
 
 
-6.total mass on the servo motor :-
+6.total mass on the Stepper motor :-
 Total Mass = mass of vertical support + mass of horizontal plate + deadweight on horizontal plate
  i.e
  Total Mass = 11.232 + 67.4 + 40 
@@ -35,15 +35,12 @@ Total Mass = mass of vertical support + mass of horizontal plate + deadweight on
               = 119 grams ( Approx )
 
    
-7.torque on servo motor :-
-Torque = total mass * distance
-          = 119 * 12
-          = 1428 g cm   
+7.torque on Stepper motor :-
+Torque = angle * distance
+          = 9 * 0.2
+          = 1.8 degrees   
 
-   converting 'g cm'  to 'kg cm'
-
-   Torque ( calc ) = 1428 / 1000
-                    = 1.428 kg cm
+   
 
     to find maximum torque multiply calculated torque with factor of safety ( fos )
 
