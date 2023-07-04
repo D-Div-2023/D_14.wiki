@@ -27,8 +27,9 @@ mass of input ( balls ) = 20 grams ( Approx )
 mass of sensors = 20 grams( Approx )
 
 
-6.total mass on the servo motor :-Total Mass = mass of vertical support + mass of horizontal plate + deadweight on horizontal plate
-   i.e
+6.total mass on the servo motor :-
+Total Mass = mass of vertical support + mass of horizontal plate + deadweight on horizontal plate
+ i.e
  Total Mass = 11.232 + 67.4 + 40 
               = 118.632 grams
               = 119 grams ( Approx )
