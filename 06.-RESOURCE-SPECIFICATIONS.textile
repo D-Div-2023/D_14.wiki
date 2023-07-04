@@ -106,3 +106,52 @@ to find maximum torque multiply calculated torque with factor of safety ( fos )
 
 6. Torqe max=0.2169*100/9.8
            =2.21kgcm
+
+mass of the rack and pinion
+
+ volume=l*b*h
+
+         38.5*2*1.5
+
+         115.5cm^3
+mass=density*volume
+
+   3.2*115.5
+
+   369.6g
+total mass=1119.08+962.054+369.6+150
+
+       2600.734g
+
+     =2.60kg
+F=coefficient of friction*m
+
+0.4*2.60
+
+=1.04kg
+
+torque calculation
+t=F* fos *r
+
+1.04 * 1.5*2
+
+3.12kg/cm
+Hence we are using DC motor with 60 rpm
+power calculation
+5v	quantity	current	Total current
+Arduino mega 2560	1	400mA	400mAFOS=400mA1.5=0.6A
+total current=0.6A
+
+power=VI
+
+=5 *0.6=3W
+
+12v	quantity	current	Total current
+DC motor	1	600mA	600mAFOS=600mA1.5=0.9A
+total current=0.9A
+
+power =VI
+
+ =12*0.9
+
+  =10.8W
