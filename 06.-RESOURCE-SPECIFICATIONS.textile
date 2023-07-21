@@ -1,56 +1,36 @@
-##  6.1 Stepper MOTOR CALCULATIONS:
+ 
+6.1 DC Motor
 
-TO FIND TORQUE ON Stepper MOTOR:
+mass of the Container and Balls
 
-1.volume of vertical support :-
-volume = area * thickness of material
-          = (12*4)*0.2
-          = 9.6 cm^3
+ volume=l*b*h
 
-2.mass of vertical support :-
- mass = volume * density of material
-         = 9.6 * 1.17 
-         = 11.232 grams
+         38.5*2*1.5
 
-3.volume of horizontal plate :-
- volume = area * thickness of material
-          = (18*16)*0.2
-          = 57.6 cm^3
+         115.5cm^3
+mass=density*volume
 
-4.mass of horizontal plate :-
- mass = volume * density of material
-         = 57.6 * 1.17 
-         = 67.4 grams
+   3.2*115.5
 
-5.deadweight on horizontal plate :-
-mass of input ( balls ) = 20 grams ( Approx )
-mass of sensors = 20 grams( Approx )
+   369.6g
+Displacement of the Motor Conveyor: (0.3m) 
+total mass=1119.08+962.054+369.6+150
 
+       2600.734g
 
-6.total mass on the Stepper motor :-
-Total Mass = mass of vertical support + mass of horizontal plate + deadweight on horizontal plate
- i.e
- Total Mass = 11.232 + 67.4 + 40 
-              = 118.632 grams
-              = 119 grams ( Approx )
+     =2.60kg
+F=coefficient of friction*m
 
-   
-7.torque on Stepper motor :-
-Torque = angle * distance
-          = 9 * 0.2
-          = 1.8 degrees   
+0.4*2.60
 
-   
+=1.04kg
 
-    to find maximum torque multiply calculated torque with factor of safety ( fos )
+torque calculation
+t=F* fos *r
 
- Maximum Torque = fos * calc torque
-                   = 1.5 * 1.428
-                   = 2.142 kg cm
+1.04 * 1.5*2
 
-
-
-
+2kg/cm
 
 ##  6.12 DC Motor
 
