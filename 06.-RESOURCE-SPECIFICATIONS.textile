@@ -82,8 +82,8 @@ t=F* fos *r
 
 1.04 * 1.5*2
 
-3.12kg/cm
-Hence we are using DC motor with 60 rpm
+2kg/cm
+Hence we are using DC motor with 150 rpm
 power calculation
 5v	quantity	current	Total current
 Arduino mega 2560	1	400mA	400mAFOS=400mA1.5=0.6A
