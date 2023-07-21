@@ -102,3 +102,20 @@ power =VI
  =12*0.9
 
   =10.8W
+Torque for Motor 1 and motor 2 is 2kg/cm
+Therefore,DC motor of 150 rpm is required 
+
+## Therefore,2 DC motors of 45rpm each for the locomotion of the model and 1 DC motor of 150rpm is required for the rotation of the middle rod 
+
+# Adapter Calculations for DC motor-
+
+|12V|Qty|Current|Total current|
+|---|---|-------|-------------|
+|150rpm|1|300mA*1|300mA|
+|150rpm|1|300mA*1|300mA|
+
+Multiplying by FOS:
+Total current=600mA*1.2=1.6A
+
+### Hence,we require 12V,1.5A Adapter 
+
